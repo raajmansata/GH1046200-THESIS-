@@ -1,0 +1,561 @@
+state,district,year,area,production,yield
+Andhra Pradesh,Chittoor,1997,42300.0,84400.0,1.995
+Andhra Pradesh,Chittoor,1998,42000.0,105400.0,2.51
+Andhra Pradesh,Chittoor,1999,37542.0,75477.0,2.01
+Andhra Pradesh,Chittoor,2000,33776.0,89236.0,2.642
+Andhra Pradesh,Chittoor,2001,24377.0,55311.0,2.269
+Andhra Pradesh,Chittoor,2002,20137.0,50020.0,2.484
+Andhra Pradesh,Chittoor,2003,18495.0,38562.0,2.085
+Andhra Pradesh,Chittoor,2004,19055.0,43331.0,2.274
+Andhra Pradesh,Chittoor,2005,16240.0,37173.0,2.289
+Andhra Pradesh,Chittoor,2006,17049.0,42520.0,2.494
+Andhra Pradesh,Chittoor,2007,15000.0,42000.0,2.8
+Andhra Pradesh,Chittoor,2008,17596.0,46242.0,2.628
+Andhra Pradesh,Chittoor,2009,19758.0,56192.0,2.844
+Andhra Pradesh,Chittoor,2010,18019.0,53639.0,2.977
+Andhra Pradesh,Chittoor,2011,17342.0,55719.0,3.213
+Andhra Pradesh,Chittoor,2012,13000.0,45000.0,3.462
+Andhra Pradesh,Chittoor,2013,15206.0,48766.0,3.207
+Andhra Pradesh,Chittoor,2014,13304.0,44462.0,3.342
+Andhra Pradesh,Chittoor,2015,9476.0,32587.0,3.439
+Andhra Pradesh,Chittoor,2016,22905.0,78527.0,3.428
+Andhra Pradesh,Chittoor,2017,15061.0,53768.0,3.57
+Andhra Pradesh,Chittoor,2018,17422.0,64122.0,3.681
+Andhra Pradesh,Chittoor,2019,10664.0,42981.0,4.03
+Andhra Pradesh,Chittoor,2020,29724.0,108006.0,3.634
+Andhra Pradesh,Chittoor,2021,38721.0,135704.0,3.505
+Andhra Pradesh,Chittoor,2022,12287.0,36828.0,2.997
+Andhra Pradesh,East Godavari,1997,214100.0,429300.0,2.005
+Andhra Pradesh,East Godavari,1998,256300.0,386600.0,1.508
+Andhra Pradesh,East Godavari,1999,244655.0,628606.0,2.569
+Andhra Pradesh,East Godavari,2000,253966.0,683423.0,2.691
+Andhra Pradesh,East Godavari,2001,220811.0,579850.0,2.626
+Andhra Pradesh,East Godavari,2002,194809.0,551115.0,2.829
+Andhra Pradesh,East Godavari,2003,234673.0,762453.0,3.249
+Andhra Pradesh,East Godavari,2004,224521.0,743614.0,3.312
+Andhra Pradesh,East Godavari,2005,217411.0,348727.0,1.604
+Andhra Pradesh,East Godavari,2006,227930.0,547716.0,2.403
+Andhra Pradesh,East Godavari,2007,242000.0,715000.0,2.955
+Andhra Pradesh,East Godavari,2008,240231.0,716609.0,2.983
+Andhra Pradesh,East Godavari,2009,202153.0,616567.0,3.05
+Andhra Pradesh,East Godavari,2010,237640.0,457704.0,1.926
+Andhra Pradesh,East Godavari,2011,197445.0,589741.0,2.987
+Andhra Pradesh,East Godavari,2012,232000.0,356000.0,1.534
+Andhra Pradesh,East Godavari,2013,235159.0,434104.0,1.846
+Andhra Pradesh,East Godavari,2014,226072.0,681833.0,3.016
+Andhra Pradesh,East Godavari,2015,227836.0,696471.0,3.057
+Andhra Pradesh,East Godavari,2016,220489.0,737644.0,3.345
+Andhra Pradesh,East Godavari,2017,225683.0,771836.0,3.42
+Andhra Pradesh,East Godavari,2018,222214.0,830017.0,3.735
+Andhra Pradesh,East Godavari,2019,221042.0,744209.0,3.367
+Andhra Pradesh,East Godavari,2020,220431.0,498020.0,2.259
+Andhra Pradesh,East Godavari,2021,229825.0,533960.0,2.323
+Andhra Pradesh,East Godavari,2022,76252.0,279665.0,3.668
+Andhra Pradesh,Guntur,1997,295000.0,845300.0,2.865
+Andhra Pradesh,Guntur,1998,298400.0,921400.0,3.088
+Andhra Pradesh,Guntur,1999,302886.0,969414.0,3.201
+Andhra Pradesh,Guntur,2000,292899.0,987363.0,3.371
+Andhra Pradesh,Guntur,2001,272468.0,935110.0,3.432
+Andhra Pradesh,Guntur,2002,202953.0,646811.0,3.187
+Andhra Pradesh,Guntur,2003,170487.0,482990.0,2.833
+Andhra Pradesh,Guntur,2004,240404.0,833961.0,3.469
+Andhra Pradesh,Guntur,2005,288879.0,892636.0,3.09
+Andhra Pradesh,Guntur,2006,288638.0,783941.0,2.716
+Andhra Pradesh,Guntur,2007,283000.0,976000.0,3.449
+Andhra Pradesh,Guntur,2008,281491.0,959321.0,3.408
+Andhra Pradesh,Guntur,2009,190526.0,683226.0,3.586
+Andhra Pradesh,Guntur,2010,271072.0,649760.0,2.397
+Andhra Pradesh,Guntur,2011,281790.0,1080921.0,3.836
+Andhra Pradesh,Guntur,2012,175000.0,608000.0,3.474
+Andhra Pradesh,Guntur,2013,280060.0,912716.0,3.259
+Andhra Pradesh,Guntur,2014,255607.0,1000190.0,3.913
+Andhra Pradesh,Guntur,2015,160608.0,465820.0,2.9
+Andhra Pradesh,Guntur,2016,163747.0,685336.0,4.185
+Andhra Pradesh,Guntur,2017,183828.0,766563.0,4.17
+Andhra Pradesh,Guntur,2018,216433.0,857796.0,3.963
+Andhra Pradesh,Guntur,2019,220272.0,877858.0,3.985
+Andhra Pradesh,Guntur,2020,213628.0,668086.0,3.127
+Andhra Pradesh,Guntur,2021,222643.0,653977.0,2.937
+Andhra Pradesh,Guntur,2022,61705.0,258966.0,4.197
+Andhra Pradesh,Krishna,1997,257900.0,699400.0,2.712
+Andhra Pradesh,Krishna,1998,280800.0,759900.0,2.706
+Andhra Pradesh,Krishna,1999,278415.0,834490.0,2.997
+Andhra Pradesh,Krishna,2000,281343.0,868787.0,3.088
+Andhra Pradesh,Krishna,2001,245114.0,714507.0,2.915
+Andhra Pradesh,Krishna,2002,243910.0,761243.0,3.121
+Andhra Pradesh,Krishna,2003,222367.0,526565.0,2.368
+Andhra Pradesh,Krishna,2004,245306.0,804849.0,3.281
+Andhra Pradesh,Krishna,2005,254919.0,697203.0,2.735
+Andhra Pradesh,Krishna,2006,251433.0,521221.0,2.073
+Andhra Pradesh,Krishna,2007,261000.0,944000.0,3.617
+Andhra Pradesh,Krishna,2008,273878.0,959395.0,3.503
+Andhra Pradesh,Krishna,2009,228196.0,784310.0,3.437
+Andhra Pradesh,Krishna,2010,260350.0,722978.0,2.777
+Andhra Pradesh,Krishna,2011,262826.0,980105.0,3.729
+Andhra Pradesh,Krishna,2012,253000.0,908000.0,3.589
+Andhra Pradesh,Krishna,2013,264371.0,773285.0,2.925
+Andhra Pradesh,Krishna,2014,235212.0,788901.0,3.354
+Andhra Pradesh,Krishna,2015,210818.0,707083.0,3.354
+Andhra Pradesh,Krishna,2016,215895.0,833499.0,3.861
+Andhra Pradesh,Krishna,2017,235984.0,930721.0,3.944
+Andhra Pradesh,Krishna,2018,245815.0,1022427.0,4.159
+Andhra Pradesh,Krishna,2019,243863.0,945538.0,3.877
+Andhra Pradesh,Krishna,2020,250926.0,812833.0,3.239
+Andhra Pradesh,Krishna,2021,247769.0,846875.0,3.418
+Andhra Pradesh,Krishna,2022,162774.0,646104.0,3.969
+Andhra Pradesh,West Godavari,1997,247200.0,630400.0,2.55
+Andhra Pradesh,West Godavari,1998,262000.0,646400.0,2.467
+Andhra Pradesh,West Godavari,1999,267083.0,685440.0,2.566
+Andhra Pradesh,West Godavari,2000,272901.0,794415.0,2.911
+Andhra Pradesh,West Godavari,2001,222720.0,576622.0,2.589
+Andhra Pradesh,West Godavari,2002,214554.0,659110.0,3.072
+Andhra Pradesh,West Godavari,2003,232235.0,812590.0,3.499
+Andhra Pradesh,West Godavari,2004,244235.0,842122.0,3.448
+Andhra Pradesh,West Godavari,2005,253521.0,475859.0,1.877
+Andhra Pradesh,West Godavari,2006,245236.0,682001.0,2.781
+Andhra Pradesh,West Godavari,2007,254000.0,825000.0,3.248
+Andhra Pradesh,West Godavari,2008,255444.0,778593.0,3.048
+Andhra Pradesh,West Godavari,2009,212887.0,660163.0,3.101
+Andhra Pradesh,West Godavari,2010,256147.0,558800.0,2.182
+Andhra Pradesh,West Godavari,2011,240266.0,764242.0,3.181
+Andhra Pradesh,West Godavari,2012,243000.0,483000.0,1.988
+Andhra Pradesh,West Godavari,2013,240396.0,521419.0,2.169
+Andhra Pradesh,West Godavari,2014,231475.0,733313.0,3.168
+Andhra Pradesh,West Godavari,2015,229204.0,727885.0,3.176
+Andhra Pradesh,West Godavari,2016,230785.0,820044.0,3.553
+Andhra Pradesh,West Godavari,2017,226760.0,807492.0,3.561
+Andhra Pradesh,West Godavari,2018,226925.0,857555.0,3.779
+Andhra Pradesh,West Godavari,2019,224398.0,850763.0,3.791
+Andhra Pradesh,West Godavari,2020,223249.0,572064.0,2.562
+Andhra Pradesh,West Godavari,2021,221874.0,675091.0,3.043
+Andhra Pradesh,West Godavari,2022,84891.0,283083.0,3.335
+Chhattisgarh,Bilaspur,1998,323500.0,216900.0,0.67
+Chhattisgarh,Bilaspur,1999,324077.0,472090.0,1.457
+Chhattisgarh,Bilaspur,2000,314066.0,195548.0,0.623
+Chhattisgarh,Bilaspur,2001,319809.0,448855.0,1.404
+Chhattisgarh,Bilaspur,2002,316368.0,212099.0,0.67
+Chhattisgarh,Bilaspur,2003,320204.0,505972.0,1.58
+Chhattisgarh,Bilaspur,2004,321626.0,433960.0,1.349
+Chhattisgarh,Bilaspur,2005,322411.0,515483.0,1.599
+Chhattisgarh,Bilaspur,2006,324475.0,462644.0,1.426
+Chhattisgarh,Bilaspur,2007,325134.0,469491.0,1.444
+Chhattisgarh,Bilaspur,2008,323407.0,447099.0,1.382
+Chhattisgarh,Bilaspur,2009,305253.0,311696.0,1.021
+Chhattisgarh,Bilaspur,2010,329117.0,551672.0,1.676
+Chhattisgarh,Bilaspur,2011,224564.0,412102.0,1.835
+Chhattisgarh,Bilaspur,2012,219766.0,436557.0,1.986
+Chhattisgarh,Bilaspur,2013,222487.0,459300.0,2.064
+Chhattisgarh,Bilaspur,2014,227579.0,456491.0,2.006
+Chhattisgarh,Bilaspur,2015,224534.0,261092.0,1.163
+Chhattisgarh,Bilaspur,2016,219092.0,515658.0,2.354
+Chhattisgarh,Bilaspur,2017,217583.0,245060.0,1.126
+Chhattisgarh,Bilaspur,2018,225344.0,421077.0,1.869
+Chhattisgarh,Bilaspur,2019,181167.0,397277.0,2.193
+Chhattisgarh,Bilaspur,2020,185962.0,485705.0,2.612
+Chhattisgarh,Bilaspur,2021,185740.0,471107.0,2.536
+Chhattisgarh,Bilaspur,2022,182696.0,619212.0,3.389
+Chhattisgarh,Durg,1998,428600.0,238800.0,0.557
+Chhattisgarh,Durg,1999,457938.0,601908.0,1.314
+Chhattisgarh,Durg,2000,435303.0,224171.0,0.515
+Chhattisgarh,Durg,2001,436807.0,605170.0,1.385
+Chhattisgarh,Durg,2002,432904.0,233410.0,0.539
+Chhattisgarh,Durg,2003,442753.0,716384.0,1.618
+Chhattisgarh,Durg,2004,449635.0,633535.0,1.409
+Chhattisgarh,Durg,2005,453535.0,746241.0,1.645
+Chhattisgarh,Durg,2006,460930.0,673868.0,1.462
+Chhattisgarh,Durg,2007,465325.0,730870.0,1.571
+Chhattisgarh,Durg,2008,464617.0,420864.0,0.906
+Chhattisgarh,Durg,2009,451263.0,355753.0,0.788
+Chhattisgarh,Durg,2010,462087.0,844764.0,1.828
+Chhattisgarh,Durg,2011,129502.0,248913.0,1.922
+Chhattisgarh,Durg,2012,129784.0,296124.0,2.282
+Chhattisgarh,Durg,2013,130671.0,253696.0,1.941
+Chhattisgarh,Durg,2014,130467.0,242048.0,1.855
+Chhattisgarh,Durg,2015,129503.0,173853.0,1.342
+Chhattisgarh,Durg,2016,134177.0,397480.0,2.962
+Chhattisgarh,Durg,2017,126836.0,173187.0,1.365
+Chhattisgarh,Durg,2018,137558.0,289006.0,2.101
+Chhattisgarh,Durg,2019,139109.0,379937.0,2.731
+Chhattisgarh,Durg,2020,145496.0,360014.0,2.474
+Chhattisgarh,Durg,2021,142153.0,329279.0,2.316
+Chhattisgarh,Durg,2022,139432.0,398262.0,2.856
+Chhattisgarh,Raigarh,2000,241943.0,116886.0,0.483
+Chhattisgarh,Raigarh,2001,241432.0,305358.0,1.265
+Chhattisgarh,Raigarh,2002,239372.0,168485.0,0.704
+Chhattisgarh,Raigarh,2003,242593.0,322350.0,1.329
+Chhattisgarh,Raigarh,2004,241526.0,250401.0,1.037
+Chhattisgarh,Raigarh,2005,240317.0,278707.0,1.16
+Chhattisgarh,Raigarh,2006,240616.0,307132.0,1.276
+Chhattisgarh,Raigarh,2007,241665.0,312306.0,1.292
+Chhattisgarh,Raigarh,2008,242366.0,296840.0,1.225
+Chhattisgarh,Raigarh,2009,240135.0,277370.0,1.155
+Chhattisgarh,Raigarh,2010,240388.0,336652.0,1.4
+Chhattisgarh,Raigarh,2011,241162.0,334923.0,1.389
+Chhattisgarh,Raigarh,2012,240220.0,362982.0,1.511
+Chhattisgarh,Raigarh,2013,237928.0,303252.0,1.275
+Chhattisgarh,Raigarh,2014,228200.0,367385.0,1.61
+Chhattisgarh,Raigarh,2015,228820.0,252504.0,1.104
+Chhattisgarh,Raigarh,2016,243089.0,560337.0,2.305
+Chhattisgarh,Raigarh,2017,227207.0,407752.0,1.795
+Chhattisgarh,Raigarh,2018,240884.0,397848.0,1.652
+Chhattisgarh,Raigarh,2019,244702.0,517811.0,2.116
+Chhattisgarh,Raigarh,2020,239613.0,453529.0,1.893
+Chhattisgarh,Raigarh,2021,238712.0,393033.0,1.646
+Chhattisgarh,Raigarh,2022,164249.0,440678.0,2.683
+Chhattisgarh,Raipur,1998,513700.0,355100.0,0.691
+Chhattisgarh,Raipur,1999,537610.0,764187.0,1.421
+Chhattisgarh,Raipur,2000,513066.0,208356.0,0.406
+Chhattisgarh,Raipur,2001,517577.0,616749.0,1.192
+Chhattisgarh,Raipur,2002,516328.0,386465.0,0.748
+Chhattisgarh,Raipur,2003,520847.0,711370.0,1.366
+Chhattisgarh,Raipur,2004,521744.0,626563.0,1.201
+Chhattisgarh,Raipur,2005,518561.0,804924.0,1.552
+Chhattisgarh,Raipur,2006,534394.0,785967.0,1.471
+Chhattisgarh,Raipur,2007,539878.0,805433.0,1.492
+Chhattisgarh,Raipur,2008,529148.0,691851.0,1.307
+Chhattisgarh,Raipur,2009,521918.0,753589.0,1.444
+Chhattisgarh,Raipur,2010,545965.0,771395.0,1.413
+Chhattisgarh,Raipur,2011,169099.0,219975.0,1.301
+Chhattisgarh,Raipur,2012,183690.0,375108.0,2.042
+Chhattisgarh,Raipur,2013,185684.0,314837.0,1.696
+Chhattisgarh,Raipur,2014,186042.0,376312.0,2.023
+Chhattisgarh,Raipur,2015,165748.0,264662.0,1.597
+Chhattisgarh,Raipur,2016,179497.0,580980.0,3.237
+Chhattisgarh,Raipur,2017,162416.0,329784.0,2.03
+Chhattisgarh,Raipur,2018,167839.0,380723.0,2.268
+Chhattisgarh,Raipur,2019,172813.0,511646.0,2.961
+Chhattisgarh,Raipur,2020,171725.0,507964.0,2.958
+Chhattisgarh,Raipur,2021,172678.0,506956.0,2.936
+Chhattisgarh,Raipur,2022,173459.0,604190.0,3.483
+Madhya Pradesh,Balaghat,1998,245200.0,230000.0,0.938
+Madhya Pradesh,Balaghat,1999,249741.0,333339.0,1.335
+Madhya Pradesh,Balaghat,2000,246559.0,209385.0,0.849
+Madhya Pradesh,Balaghat,2001,249479.0,358158.0,1.436
+Madhya Pradesh,Balaghat,2002,247502.0,207801.0,0.84
+Madhya Pradesh,Balaghat,2003,252065.0,370435.0,1.47
+Madhya Pradesh,Balaghat,2004,224800.0,246491.0,1.096
+Madhya Pradesh,Balaghat,2005,248696.0,365281.0,1.469
+Madhya Pradesh,Balaghat,2006,248652.0,299342.0,1.204
+Madhya Pradesh,Balaghat,2007,249811.0,354236.0,1.418
+Madhya Pradesh,Balaghat,2008,249835.0,275043.0,1.101
+Madhya Pradesh,Balaghat,2010,247865.0,353009.0,1.424
+Madhya Pradesh,Balaghat,2011,255517.0,346073.0,1.354
+Madhya Pradesh,Balaghat,2012,260767.0,486464.0,1.866
+Madhya Pradesh,Balaghat,2013,258647.0,434079.0,1.678
+Madhya Pradesh,Balaghat,2014,245000.0,449330.0,1.834
+Madhya Pradesh,Balaghat,2015,266000.0,449330.0,1.689
+Madhya Pradesh,Balaghat,2016,272000.0,675330.0,2.483
+Madhya Pradesh,Balaghat,2017,215000.0,378540.0,1.761
+Madhya Pradesh,Balaghat,2018,300301.0,603446.0,2.009
+Madhya Pradesh,Balaghat,2019,321002.0,707237.33,2.203
+Madhya Pradesh,Balaghat,2020,310239.0,683524.0,2.203
+Madhya Pradesh,Balaghat,2021,301090.0,588130.0,1.953
+Madhya Pradesh,Balaghat,2022,306354.0,897617.0,2.93
+Madhya Pradesh,Jabalpur,1998,56100.0,28800.0,0.513
+Madhya Pradesh,Jabalpur,1999,54257.0,63439.0,1.169
+Madhya Pradesh,Jabalpur,2000,56193.0,30982.0,0.551
+Madhya Pradesh,Jabalpur,2001,61330.0,54828.0,0.894
+Madhya Pradesh,Jabalpur,2002,61466.0,48730.0,0.793
+Madhya Pradesh,Jabalpur,2003,67396.0,78545.0,1.165
+Madhya Pradesh,Jabalpur,2004,70140.0,78462.0,1.119
+Madhya Pradesh,Jabalpur,2005,58519.0,52292.0,0.894
+Madhya Pradesh,Jabalpur,2006,64184.0,53470.0,0.833
+Madhya Pradesh,Jabalpur,2007,65761.0,43209.0,0.657
+Madhya Pradesh,Jabalpur,2008,67404.0,55256.0,0.82
+Madhya Pradesh,Jabalpur,2010,67596.0,83587.0,1.237
+Madhya Pradesh,Jabalpur,2011,72237.0,93156.0,1.29
+Madhya Pradesh,Jabalpur,2012,81619.0,169606.0,2.078
+Madhya Pradesh,Jabalpur,2013,81546.0,76621.0,0.94
+Madhya Pradesh,Jabalpur,2014,80000.0,86670.0,1.083
+Madhya Pradesh,Jabalpur,2015,94000.0,86660.0,0.922
+Madhya Pradesh,Jabalpur,2016,115000.0,322660.0,2.806
+Madhya Pradesh,Jabalpur,2017,109000.0,271620.0,2.492
+Madhya Pradesh,Jabalpur,2018,151818.0,210609.33,1.387
+Madhya Pradesh,Jabalpur,2019,165591.0,426947.33,2.578
+Madhya Pradesh,Jabalpur,2020,180140.0,464459.33,2.578
+Madhya Pradesh,Jabalpur,2021,186169.0,522267.33,2.805
+Madhya Pradesh,Jabalpur,2022,181663.0,673606.0,3.708
+Madhya Pradesh,Rewa,1998,128600.0,46800.0,0.364
+Madhya Pradesh,Rewa,1999,135042.0,80061.0,0.593
+Madhya Pradesh,Rewa,2000,134789.0,73982.0,0.549
+Madhya Pradesh,Rewa,2001,145397.0,136581.0,0.939
+Madhya Pradesh,Rewa,2002,140685.0,96251.0,0.684
+Madhya Pradesh,Rewa,2003,147133.0,138215.0,0.939
+Madhya Pradesh,Rewa,2004,141563.0,89532.0,0.632
+Madhya Pradesh,Rewa,2005,143320.0,138116.0,0.964
+Madhya Pradesh,Rewa,2006,137689.0,89171.0,0.648
+Madhya Pradesh,Rewa,2007,131607.0,68954.0,0.524
+Madhya Pradesh,Rewa,2008,136926.0,133680.0,0.976
+Madhya Pradesh,Rewa,2010,102073.0,67453.0,0.661
+Madhya Pradesh,Rewa,2011,116322.0,142916.0,1.229
+Madhya Pradesh,Rewa,2012,123510.0,199651.0,1.616
+Madhya Pradesh,Rewa,2013,119623.0,214112.0,1.79
+Madhya Pradesh,Rewa,2014,136000.0,246000.0,1.809
+Madhya Pradesh,Rewa,2015,121000.0,118660.0,0.981
+Madhya Pradesh,Rewa,2016,126000.0,352000.0,2.794
+Madhya Pradesh,Rewa,2017,121300.0,625900.0,5.16
+Madhya Pradesh,Rewa,2018,230346.0,443550.0,1.926
+Madhya Pradesh,Rewa,2019,251894.0,680354.66,2.701
+Madhya Pradesh,Rewa,2020,299099.0,807853.33,2.701
+Madhya Pradesh,Rewa,2021,323983.0,892248.66,2.754
+Madhya Pradesh,Rewa,2022,280363.0,1117807.0,3.987
+Punjab,Amritsar,1997,292000.0,879000.0,3.01
+Punjab,Amritsar,1998,305000.0,878000.0,2.879
+Punjab,Amritsar,1999,319000.0,991000.0,3.107
+Punjab,Amritsar,2000,319000.0,972000.0,3.047
+Punjab,Amritsar,2001,319000.0,958000.0,3.003
+Punjab,Amritsar,2002,311000.0,879000.0,2.826
+Punjab,Amritsar,2003,326000.0,872000.0,2.675
+Punjab,Amritsar,2004,334000.0,1034000.0,3.096
+Punjab,Amritsar,2005,345000.0,1003000.0,2.907
+Punjab,Amritsar,2006,178000.0,538000.0,3.022
+Punjab,Amritsar,2007,178000.0,546000.0,3.067
+Punjab,Amritsar,2008,183000.0,532000.0,2.907
+Punjab,Amritsar,2009,185000.0,501000.0,2.708
+Punjab,Amritsar,2010,186000.0,503000.0,2.704
+Punjab,Amritsar,2011,184000.0,482000.0,2.62
+Punjab,Amritsar,2012,185000.0,544000.0,2.941
+Punjab,Amritsar,2013,182000.0,518000.0,2.846
+Punjab,Amritsar,2014,182000.0,505000.0,2.775
+Punjab,Amritsar,2015,181000.0,513000.0,2.834
+Punjab,Amritsar,2016,180000.0,574000.0,3.189
+Punjab,Amritsar,2017,180000.0,677000.0,3.761
+Punjab,Amritsar,2018,180000.0,537000.0,2.983
+Punjab,Amritsar,2019,181000.0,598000.0,3.304
+Punjab,Amritsar,2020,184700.0,617000.0,3.341
+Punjab,Amritsar,2021,183000.0,659000.0,3.601
+Punjab,Amritsar,2022,181000.0,644000.0,3.558
+Punjab,Ferozepur,1997,252000.0,910000.0,3.611
+Punjab,Ferozepur,1998,275000.0,922000.0,3.353
+Punjab,Ferozepur,1999,280000.0,982000.0,3.507
+Punjab,Ferozepur,2000,248000.0,898000.0,3.621
+Punjab,Ferozepur,2001,230000.0,864000.0,3.757
+Punjab,Ferozepur,2002,234000.0,824000.0,3.521
+Punjab,Ferozepur,2003,244000.0,903000.0,3.701
+Punjab,Ferozepur,2004,238000.0,941000.0,3.954
+Punjab,Ferozepur,2005,236000.0,956000.0,4.051
+Punjab,Ferozepur,2006,235000.0,948000.0,4.034
+Punjab,Ferozepur,2007,243000.0,1010000.0,4.156
+Punjab,Ferozepur,2008,260000.0,1051000.0,4.042
+Punjab,Ferozepur,2009,262000.0,964000.0,3.679
+Punjab,Ferozepur,2010,258000.0,954000.0,3.698
+Punjab,Ferozepur,2011,257000.0,889000.0,3.459
+Punjab,Ferozepur,2012,182000.0,766000.0,4.209
+Punjab,Ferozepur,2013,183000.0,766000.0,4.186
+Punjab,Ferozepur,2014,189000.0,733000.0,3.878
+Punjab,Ferozepur,2015,187000.0,729000.0,3.898
+Punjab,Ferozepur,2016,187000.0,791000.0,4.23
+Punjab,Ferozepur,2017,185000.0,842000.0,4.551
+Punjab,Ferozepur,2018,186000.0,829000.0,4.457
+Punjab,Ferozepur,2019,114000.0,307000.0,2.693
+Punjab,Ferozepur,2020,188600.0,823000.0,4.364
+Punjab,Ferozepur,2021,187800.0,827000.0,4.404
+Punjab,Ferozepur,2022,187300.0,897000.0,4.789
+Punjab,Ludhiana,1997,234000.0,899000.0,3.842
+Punjab,Ludhiana,1998,241000.0,789000.0,3.274
+Punjab,Ludhiana,1999,237000.0,856000.0,3.612
+Punjab,Ludhiana,2000,238000.0,939000.0,3.945
+Punjab,Ludhiana,2001,235000.0,916000.0,3.898
+Punjab,Ludhiana,2002,236000.0,1020000.0,4.322
+Punjab,Ludhiana,2003,241000.0,1047000.0,4.344
+Punjab,Ludhiana,2004,400000.0,1144000.0,2.86
+Punjab,Ludhiana,2005,250000.0,1130000.0,4.52
+Punjab,Ludhiana,2006,248000.0,1084000.0,4.371
+Punjab,Ludhiana,2007,250000.0,1133000.0,4.532
+Punjab,Ludhiana,2008,254000.0,1135000.0,4.469
+Punjab,Ludhiana,2009,257000.0,1206000.0,4.693
+Punjab,Ludhiana,2010,257000.0,1133000.0,4.409
+Punjab,Ludhiana,2011,257000.0,1094000.0,4.257
+Punjab,Ludhiana,2012,257000.0,1169000.0,4.549
+Punjab,Ludhiana,2013,257000.0,1137000.0,4.424
+Punjab,Ludhiana,2014,257000.0,1119000.0,4.354
+Punjab,Ludhiana,2015,257000.0,1181000.0,4.595
+Punjab,Ludhiana,2016,259000.0,1247000.0,4.815
+Punjab,Ludhiana,2017,258000.0,1224000.0,4.744
+Punjab,Ludhiana,2018,259000.0,1153000.0,4.452
+Punjab,Ludhiana,2019,259000.0,1211000.0,4.676
+Punjab,Ludhiana,2020,258600.0,1264000.0,4.888
+Punjab,Ludhiana,2021,258700.0,1246000.0,4.816
+Punjab,Ludhiana,2022,258800.0,1236000.0,4.776
+Punjab,Patiala,1997,240000.0,792000.0,3.3
+Punjab,Patiala,1998,246000.0,772000.0,3.138
+Punjab,Patiala,1999,250000.0,812000.0,3.248
+Punjab,Patiala,2000,255000.0,854000.0,3.349
+Punjab,Patiala,2001,252000.0,908000.0,3.603
+Punjab,Patiala,2002,237000.0,818000.0,3.451
+Punjab,Patiala,2003,246000.0,950000.0,3.862
+Punjab,Patiala,2004,250000.0,965000.0,3.86
+Punjab,Patiala,2005,252000.0,996000.0,3.952
+Punjab,Patiala,2006,237000.0,989000.0,4.173
+Punjab,Patiala,2007,234000.0,999000.0,4.269
+Punjab,Patiala,2008,238000.0,1009000.0,4.239
+Punjab,Patiala,2009,240000.0,1021000.0,4.254
+Punjab,Patiala,2010,234000.0,873000.0,3.731
+Punjab,Patiala,2011,234000.0,903000.0,3.859
+Punjab,Patiala,2012,233000.0,922000.0,3.957
+Punjab,Patiala,2013,231000.0,959000.0,4.152
+Punjab,Patiala,2014,230000.0,904000.0,3.93
+Punjab,Patiala,2015,230000.0,910000.0,3.957
+Punjab,Patiala,2016,232000.0,984000.0,4.241
+Punjab,Patiala,2017,233000.0,1001000.0,4.296
+Punjab,Patiala,2018,234000.0,920000.0,3.932
+Punjab,Patiala,2019,235000.0,928000.0,3.949
+Punjab,Patiala,2020,234300.0,1048000.0,4.473
+Punjab,Patiala,2021,233700.0,1008000.0,4.313
+Punjab,Patiala,2022,233600.0,966000.0,4.135
+Punjab,Sangrur,1997,333000.0,1277000.0,3.835
+Punjab,Sangrur,1998,353000.0,1262000.0,3.575
+Punjab,Sangrur,1999,360000.0,1282000.0,3.561
+Punjab,Sangrur,2000,357000.0,1342000.0,3.759
+Punjab,Sangrur,2001,349000.0,1362000.0,3.903
+Punjab,Sangrur,2002,352000.0,1429000.0,4.06
+Punjab,Sangrur,2003,366000.0,1566000.0,4.279
+Punjab,Sangrur,2004,367000.0,1710000.0,4.659
+Punjab,Sangrur,2005,367000.0,1625000.0,4.428
+Punjab,Sangrur,2006,362000.0,1637000.0,4.522
+Punjab,Sangrur,2007,262000.0,1207000.0,4.607
+Punjab,Sangrur,2008,267000.0,1233000.0,4.618
+Punjab,Sangrur,2009,271000.0,1273000.0,4.697
+Punjab,Sangrur,2010,272000.0,1185000.0,4.357
+Punjab,Sangrur,2011,274000.0,1188000.0,4.336
+Punjab,Sangrur,2012,276000.0,1299000.0,4.707
+Punjab,Sangrur,2013,273000.0,1290000.0,4.725
+Punjab,Sangrur,2014,271000.0,1281000.0,4.727
+Punjab,Sangrur,2015,274000.0,1334000.0,4.869
+Punjab,Sangrur,2016,278000.0,1355000.0,4.874
+Punjab,Sangrur,2017,284000.0,1442000.0,5.077
+Punjab,Sangrur,2018,287000.0,1353000.0,4.714
+Punjab,Sangrur,2019,289000.0,1362000.0,4.713
+Punjab,Sangrur,2020,290800.0,1531000.0,5.265
+Punjab,Sangrur,2021,238700.0,1195000.0,5.006
+Punjab,Sangrur,2022,238700.0,1231000.0,5.157
+Uttar Pradesh,Bareilly,1997,162862.0,376411.0,2.311
+Uttar Pradesh,Bareilly,1998,172969.0,361703.0,2.091
+Uttar Pradesh,Bareilly,1999,181820.0,386081.0,2.123
+Uttar Pradesh,Bareilly,2000,179743.0,348088.0,1.937
+Uttar Pradesh,Bareilly,2001,175784.0,363683.0,2.069
+Uttar Pradesh,Bareilly,2002,122792.0,229487.0,1.869
+Uttar Pradesh,Bareilly,2003,159862.0,338695.0,2.119
+Uttar Pradesh,Bareilly,2004,187526.0,359792.0,1.919
+Uttar Pradesh,Bareilly,2005,159862.0,301819.0,1.888
+Uttar Pradesh,Bareilly,2006,187526.0,335484.0,1.789
+Uttar Pradesh,Bareilly,2007,151272.0,292711.0,1.935
+Uttar Pradesh,Bareilly,2008,186648.0,326447.0,1.749
+Uttar Pradesh,Bareilly,2009,149116.0,266321.0,1.786
+Uttar Pradesh,Bareilly,2010,163015.0,270279.0,1.658
+Uttar Pradesh,Bareilly,2011,166888.0,420558.0,2.52
+Uttar Pradesh,Bareilly,2012,145203.0,324384.0,2.234
+Uttar Pradesh,Bareilly,2013,162916.0,366561.0,2.25
+Uttar Pradesh,Bareilly,2014,162390.0,334361.0,2.059
+Uttar Pradesh,Bareilly,2015,158117.0,326353.0,2.064
+Uttar Pradesh,Bareilly,2016,159246.0,356074.0,2.236
+Uttar Pradesh,Bareilly,2017,144194.0,354861.0,2.461
+Uttar Pradesh,Bareilly,2018,150203.0,401793.0,2.675
+Uttar Pradesh,Bareilly,2019,164822.0,394089.0,2.391
+Uttar Pradesh,Bareilly,2020,156904.0,489854.0,3.122
+Uttar Pradesh,Bareilly,2021,163311.0,408441.0,2.501
+Uttar Pradesh,Bareilly,2022,162363.0,486764.0,2.998
+Uttar Pradesh,Gorakhpur,1997,152774.0,245823.0,1.609
+Uttar Pradesh,Gorakhpur,1998,139260.0,197081.0,1.415
+Uttar Pradesh,Gorakhpur,1999,151577.0,285787.0,1.885
+Uttar Pradesh,Gorakhpur,2000,149402.0,278272.0,1.863
+Uttar Pradesh,Gorakhpur,2001,155864.0,262873.0,1.687
+Uttar Pradesh,Gorakhpur,2002,151601.0,227291.0,1.499
+Uttar Pradesh,Gorakhpur,2003,150889.0,305263.0,2.023
+Uttar Pradesh,Gorakhpur,2004,148255.0,224879.0,1.517
+Uttar Pradesh,Gorakhpur,2005,150889.0,271902.0,1.802
+Uttar Pradesh,Gorakhpur,2006,145171.0,246210.0,1.696
+Uttar Pradesh,Gorakhpur,2007,149578.0,282104.0,1.886
+Uttar Pradesh,Gorakhpur,2008,152772.0,296072.0,1.938
+Uttar Pradesh,Gorakhpur,2009,152407.0,277533.0,1.821
+Uttar Pradesh,Gorakhpur,2010,153977.0,312111.0,2.027
+Uttar Pradesh,Gorakhpur,2011,152103.0,332041.0,2.183
+Uttar Pradesh,Gorakhpur,2012,151122.0,344256.0,2.278
+Uttar Pradesh,Gorakhpur,2013,150740.0,362228.0,2.403
+Uttar Pradesh,Gorakhpur,2014,152431.0,336873.0,2.21
+Uttar Pradesh,Gorakhpur,2015,150502.0,209950.0,1.395
+Uttar Pradesh,Gorakhpur,2016,152450.0,282033.0,1.85
+Uttar Pradesh,Gorakhpur,2017,153182.0,390920.0,2.552
+Uttar Pradesh,Gorakhpur,2018,150555.0,401681.0,2.668
+Uttar Pradesh,Gorakhpur,2019,146139.0,408605.0,2.796
+Uttar Pradesh,Gorakhpur,2020,152141.0,366508.0,2.409
+Uttar Pradesh,Gorakhpur,2021,156262.0,348777.0,2.232
+Uttar Pradesh,Gorakhpur,2022,152450.0,364203.0,2.389
+Uttar Pradesh,Kheri,1997,184332.0,475902.0,2.582
+Uttar Pradesh,Kheri,1998,189267.0,421981.0,2.23
+Uttar Pradesh,Kheri,1999,188822.0,481946.0,2.552
+Uttar Pradesh,Kheri,2000,188067.0,477644.0,2.54
+Uttar Pradesh,Kheri,2001,187416.0,484045.0,2.583
+Uttar Pradesh,Kheri,2002,172651.0,363489.0,2.105
+Uttar Pradesh,Kheri,2003,179692.0,428236.0,2.383
+Uttar Pradesh,Kheri,2004,190686.0,397276.0,2.083
+Uttar Pradesh,Kheri,2005,176122.0,396803.0,2.253
+Uttar Pradesh,Kheri,2006,183844.0,376880.0,2.05
+Uttar Pradesh,Kheri,2007,179820.0,372227.0,2.07
+Uttar Pradesh,Kheri,2008,187595.0,334107.0,1.781
+Uttar Pradesh,Kheri,2009,163394.0,321886.0,1.97
+Uttar Pradesh,Kheri,2010,181676.0,393329.0,2.165
+Uttar Pradesh,Kheri,2011,184419.0,443159.0,2.403
+Uttar Pradesh,Kheri,2012,183167.0,469457.0,2.563
+Uttar Pradesh,Kheri,2013,173556.0,467907.0,2.696
+Uttar Pradesh,Kheri,2014,155403.0,423318.0,2.724
+Uttar Pradesh,Kheri,2015,156370.0,411097.0,2.629
+Uttar Pradesh,Kheri,2016,180092.0,499575.0,2.774
+Uttar Pradesh,Kheri,2017,179639.0,561552.0,3.126
+Uttar Pradesh,Kheri,2018,166143.0,562228.0,3.384
+Uttar Pradesh,Kheri,2019,188899.0,611844.0,3.239
+Uttar Pradesh,Kheri,2020,183890.0,630743.0,3.43
+Uttar Pradesh,Kheri,2021,183674.0,521450.0,2.839
+Uttar Pradesh,Kheri,2022,181111.0,509646.0,2.814
+Uttar Pradesh,Prayagraj,1997,142391.0,264382.0,1.857
+Uttar Pradesh,Prayagraj,1998,187453.0,334437.0,1.784
+Uttar Pradesh,Prayagraj,1999,205329.0,431418.0,2.101
+Uttar Pradesh,Prayagraj,2000,210540.0,385279.0,1.83
+Uttar Pradesh,Prayagraj,2001,182098.0,364115.0,2.0
+Uttar Pradesh,Prayagraj,2002,165627.0,315023.0,1.902
+Uttar Pradesh,Prayagraj,2003,175078.0,408380.0,2.333
+Uttar Pradesh,Prayagraj,2004,162912.0,291720.0,1.791
+Uttar Pradesh,Prayagraj,2005,187745.0,378494.0,2.016
+Uttar Pradesh,Prayagraj,2006,162136.0,342918.0,2.115
+Uttar Pradesh,Prayagraj,2007,165636.0,356449.0,2.152
+Uttar Pradesh,Prayagraj,2008,185494.0,453347.0,2.444
+Uttar Pradesh,Prayagraj,2009,105361.0,228633.0,2.17
+Uttar Pradesh,Prayagraj,2010,141316.0,328560.0,2.325
+Uttar Pradesh,Prayagraj,2011,155232.0,397083.0,2.558
+Uttar Pradesh,Prayagraj,2012,148937.0,427300.0,2.869
+Uttar Pradesh,Prayagraj,2013,159525.0,420986.0,2.639
+Uttar Pradesh,Prayagraj,2014,149419.0,313780.0,2.1
+Uttar Pradesh,Prayagraj,2015,146462.0,268465.0,1.833
+Uttar Pradesh,Prayagraj,2016,166477.0,459976.0,2.763
+Uttar Pradesh,Prayagraj,2017,167118.0,458572.0,2.744
+Uttar Pradesh,Prayagraj,2018,154505.0,482056.0,3.12
+Uttar Pradesh,Prayagraj,2019,154773.0,483047.0,3.121
+Uttar Pradesh,Prayagraj,2020,157847.0,496271.0,3.144
+Uttar Pradesh,Prayagraj,2021,155939.0,464698.0,2.98
+Uttar Pradesh,Prayagraj,2022,155598.0,469439.0,3.017
+Uttar Pradesh,Varanasi,1997,43189.0,115352.0,2.671
+Uttar Pradesh,Varanasi,1998,49869.0,121321.0,2.433
+Uttar Pradesh,Varanasi,1999,50073.0,136151.0,2.719
+Uttar Pradesh,Varanasi,2000,50174.0,120656.0,2.405
+Uttar Pradesh,Varanasi,2001,50666.0,126909.0,2.505
+Uttar Pradesh,Varanasi,2002,49582.0,89166.0,1.798
+Uttar Pradesh,Varanasi,2003,50096.0,133775.0,2.67
+Uttar Pradesh,Varanasi,2004,48948.0,28319.0,0.579
+Uttar Pradesh,Varanasi,2005,47369.0,72048.0,1.521
+Uttar Pradesh,Varanasi,2006,60959.0,95645.0,1.569
+Uttar Pradesh,Varanasi,2007,50910.0,86343.0,1.696
+Uttar Pradesh,Varanasi,2008,51740.0,111034.0,2.146
+Uttar Pradesh,Varanasi,2009,39295.0,58274.0,1.483
+Uttar Pradesh,Varanasi,2010,42021.0,84882.0,2.02
+Uttar Pradesh,Varanasi,2011,50950.0,112854.0,2.215
+Uttar Pradesh,Varanasi,2012,42757.0,103814.0,2.428
+Uttar Pradesh,Varanasi,2013,46938.0,100964.0,2.151
+Uttar Pradesh,Varanasi,2014,43862.0,101848.0,2.322
+Uttar Pradesh,Varanasi,2015,45770.0,94240.0,2.059
+Uttar Pradesh,Varanasi,2016,50288.0,123457.0,2.455
+Uttar Pradesh,Varanasi,2017,51719.0,131832.0,2.549
+Uttar Pradesh,Varanasi,2018,48013.0,121425.0,2.529
+Uttar Pradesh,Varanasi,2019,47540.0,126266.0,2.656
+Uttar Pradesh,Varanasi,2020,50974.0,134011.0,2.629
+Uttar Pradesh,Varanasi,2021,48057.0,131724.0,2.741
+Uttar Pradesh,Varanasi,2022,48019.0,135558.0,2.823
