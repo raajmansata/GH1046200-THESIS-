@@ -14,13 +14,9 @@ Districts*.
 
 | File | Description |
 |---|---|
-| `GH1046200.ipynb` | Complete analysis pipeline. Runs end to end in Google Colab. |
-| `crop_kharif_rice_22_districts.csv` | Kharif rice yield records for the 22 study districts, 1997–2022 (560 rows), filtered from the national DES/APY series. |
-| `nasa_power_monthly_v2.csv` | Monthly NASA POWER weather for the 22 district centroids, January–September, with precipitation converted to millimetres per month. |
-
-The full national DES/APY file is not included here because of its size. It is publicly
-available from the Government of India open data portal; the filtering applied to it is in
-Section 2 of the notebook, and the resulting subset is provided above.
+| `GH1046200.ipynb` | Complete analysis pipeline, saved with the outputs of the final run (17 December 2026). Runs end to end in Google Colab. |
+| `crop-wise-area-production-yield.zip` | The full national DES/APY district-wise crop file (all crops and seasons). The notebook unzips it automatically and applies the filtering described in Section 3. |
+| `nasa_power_monthly_v2.csv` | Monthly NASA POWER weather for the 22 district centroids, January–September, 1997–2022, as downloaded in the final run. |
 
 ---
 
@@ -43,17 +39,16 @@ quantile regression.
 ## How to reproduce
 
 1. Open `GH1046200.ipynb` in [Google Colab](https://colab.research.google.com/).
-2. Upload the national DES/APY CSV when prompted, or point `CROP_CSV` at
-   `crop_kharif_rice_22_districts.csv` in this repository.
-3. Run all cells. Total runtime is approximately 10 minutes, most of it the NASA POWER download.
+2. Upload `crop-wise-area-production-yield.zip` (and, optionally, `nasa_power_monthly_v2.csv`) to the Colab session.
+3. Run all cells.
 
 If `nasa_power_monthly_v2.csv` is placed alongside the notebook, the weather download is skipped
-and the cached file is used instead.
+and the cached file is used instead; otherwise the notebook downloads it from NASA POWER.
 
 ### Requirements
 
 Python 3.10+ with `lightgbm`, `xgboost`, `shap`, `scikit-learn`, `pandas`, `numpy`,
-`matplotlib` and `requests`. The first cell of the notebook installs these.
+`matplotlib` and `requests`. The first cell of the notebook installs any that are missing.
 
 ---
 
